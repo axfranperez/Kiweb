@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro / Login (Demo href)</title>
+  <link rel="stylesheet" href="logeo.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Registro / Login</h1>
+    <p class="note"> <code></code>  <strong></strong></p>
+
+    <div class="tabs">
+      <button id="btnLogin" class="active">Login</button>
+      <button id="btnRegister">Registro</button>
+    </div>
+
+   
+    <div id="formLogin" class="form">
+      <input id="loginEmail" type="email" placeholder="Correo electrónico" autocomplete="off" />
+      <input id="loginPass" type="password" placeholder="Contraseña" autocomplete="off" />
+   
+      <a href="index.html" class="submit" id="loginHref">Iniciar sesión (Demo)</a>
+    </div>
+
+   
+    <div id="formRegister" class="form hidden">
+      <input id="regName" type="text" placeholder="Nombre completo" autocomplete="off" />
+      <input id="regEmail" type="email" placeholder="Correo electrónico" autocomplete="off" />
+      <input id="regPass" type="password" placeholder="Contraseña" autocomplete="off" />
+      
+      <a href="index.html" class="submit" id="regHref">Registrarse (Demo)</a>
+    </div>
+
+    <div id="status" class="status hidden">Gracias — redirigiendo...</div>
+  </div>
+
+  <script>
+    const btnLogin = document.getElementById('btnLogin');
+    const btnRegister = document.getElementById('btnRegister');
+    const formLogin = document.getElementById('formLogin');
+    const formRegister = document.getElementById('formRegister');
+    const status = document.getElementById('status');
+
+    btnLogin.addEventListener('click', () => {
+      formLogin.classList.remove('hidden');
+      formRegister.classList.add('hidden');
+      btnLogin.classList.add('active');
+      btnRegister.classList.remove('active');
+    });
+
+    btnRegister.addEventListener('click', () => {
+      formLogin.classList.add('hidden');
+      formRegister.classList.remove('hidden');
+      btnRegister.classList.add('active');
+      btnLogin.classList.remove('active');
+    });
+
+   
+    document.getElementById('loginHref').addEventListener('click', () => {
+    
+      status.classList.remove('hidden');
+      status.textContent = 'Gracias — redirigiendo...';
+
+     
+      setTimeout(() => {
+        document.getElementById('loginEmail').value = '';
+        document.getElementById('loginPass').value = '';
+      }, 50);
+   
+    });
+
+    document.getElementById('regHref').addEventListener('click', () => {
+      status.classList.remove('hidden');
+      status.textContent = 'Gracias — redirigiendo...';
+      setTimeout(() => {
+        document.getElementById('regName').value = '';
+        document.getElementById('regEmail').value = '';
+        document.getElementById('regPass').value = '';
+      }, 50);
+    });
+  </script>
+</body>
+</html>

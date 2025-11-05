@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #A7E3B6;
+  color: #1c1c1c;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+.header {
+  background-color: #92D6A5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 50px;
+  color: #000;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #064E3B;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.compra-card {
+  background: #C4ECCE;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+.compra-card h2 {
+  color: #064E3B;
+  margin-bottom: 25px;
+}
+
+.producto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.producto img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.nombre-producto {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 25px;
+  background: #064E3B;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: background 0.3s ease;
+}
+
+.boton-volver:hover {
+  background: #046C4E;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #92D6A5;
+  color: #064E3B;
+  font-size: 14px;
+}
+

@@ -1,0 +1,23 @@
+# Archivos temporales y de sistema
+*.cdr
+*.lnk
+*.enc
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
+
+# Archivos de respaldo
+*~
+*.bak
+*.backup
+
+# Archivos de descarga
+*.descargar
+
+# Archivos PDF de iconos (si no son necesarios)
+*.icon.pdf
+
